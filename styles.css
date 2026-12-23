@@ -1,0 +1,136 @@
+/* Little Chip Sweets — shared styles. Works on phones and computers. */
+:root {
+  --brown: #5A2A0E;
+  --caramel: #8F4A12;
+  --pink: #FFC9C4;
+  --pink-soft: #FFE3DF;
+  --pink-number: #FFB3AD;
+  --cream: #FEF2E3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: Nunito, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.55;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--brown); }
+a:hover { color: #A8432F; }
+a:focus-visible { outline: 3px solid var(--brown); outline-offset: 3px; }
+h1, h2, .script { font-family: 'Oleo Script', cursive; font-weight: 700; line-height: 1.05; margin: 0; }
+h3, p { margin: 0; }
+.wrap { max-width: 1160px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* Header */
+.site-header { background: var(--pink); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-top: 16px; padding-bottom: 12px; }
+.brand { font-family: 'Oleo Script', cursive; font-weight: 700; font-size: 32px; line-height: 44px; text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 26px; font-weight: 800; font-size: 17px; }
+.site-nav a { line-height: 44px; text-decoration: none; }
+.site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+
+/* Buttons */
+.btn { display: inline-block; font-weight: 800; font-size: 19px; line-height: 24px; padding: 17px 32px; border-radius: 999px; text-decoration: none; text-align: center; }
+.btn-dark { background: var(--brown); color: var(--cream); }
+.btn-dark:hover { color: var(--pink); }
+.btn-outline { border: 3px solid var(--brown); padding: 14px 29px; }
+.btn-pink { background: var(--pink); color: var(--brown); }
+.warning { font-weight: 800; font-size: 16px; color: var(--caramel); }
+
+/* Scalloped edges */
+.scallop { height: 34px; margin-top: -2px; background-repeat: repeat-x; background-position: center top; background-size: 64px 40px; }
+.scallop-pink { background-image: radial-gradient(circle at 32px 0, var(--pink) 30px, transparent 31px); }
+.scallop-brown { background-image: radial-gradient(circle at 32px 0, var(--brown) 30px, transparent 31px); }
+
+/* Hero */
+.hero { background: var(--pink); }
+.hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 56px; padding-top: 24px; padding-bottom: 56px; }
+.hero-text { flex: 1 1 340px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.hero h1 { font-size: clamp(52px, 7.4vw, 96px); line-height: 1; }
+.hero-lead { font-size: 21px; max-width: 440px; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero-art { flex: 1 1 340px; display: flex; justify-content: center; }
+.hero-art img { width: 100%; max-width: 580px; }
+
+/* Sections */
+.section { padding-top: 72px; padding-bottom: 88px; }
+.section h2 { font-size: clamp(40px, 5vw, 60px); }
+.section-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px; }
+
+/* Cookies */
+.cookies { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 44px 28px; }
+.cookie { display: flex; flex-direction: column; gap: 6px; }
+.cookie img { max-width: 270px; margin-bottom: 12px; }
+.cookie h3 { font-weight: 800; font-size: 23px; line-height: 1.25; }
+.cookie p { font-size: 17px; }
+.price { font-weight: 800; color: var(--caramel); margin-top: 4px; }
+
+/* About (home page section and about page) */
+.about { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px; }
+.about-text { flex: 1 1 360px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; font-size: 19px; }
+.photo-slot { flex: 1 1 300px; max-width: 440px; aspect-ratio: 4 / 5; background: var(--pink-soft); border-radius: 28px; display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--caramel); text-align: center; padding: 16px; }
+.eyebrow { font-weight: 800; font-size: 17px; color: var(--caramel); }
+
+/* Ordering */
+.mascot { display: flex; justify-content: center; padding: 0 24px; }
+.mascot img { width: 100%; max-width: 480px; margin-bottom: -2px; }
+.order { background: var(--brown); color: var(--cream); }
+.order .wrap { display: flex; flex-direction: column; align-items: center; gap: 44px; padding-top: 64px; padding-bottom: 80px; }
+.order h2 { text-align: center; }
+.steps { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px 48px; }
+.steps li { display: flex; flex-direction: column; gap: 6px; }
+.step-num { font-family: 'Oleo Script', cursive; font-size: 56px; line-height: 1; color: var(--pink-number); }
+.steps h3 { font-weight: 800; font-size: 24px; }
+
+/* More sweets */
+.sweets { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px; }
+.sweets-art { flex: 1 1 320px; display: flex; justify-content: center; }
+.sweets-art img { width: 100%; max-width: 440px; }
+.sweets-text { flex: 1 1 340px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+
+/* How it works (about page) */
+.facts { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px 40px; }
+.facts h3 { font-weight: 800; font-size: 24px; }
+.center-stack { display: flex; flex-direction: column; align-items: center; gap: 40px; }
+
+/* Footer */
+.site-footer { background: var(--pink); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 32px; padding-bottom: 32px; font-size: 17px; }
+.footer-brand { display: flex; flex-direction: column; }
+.footer-brand .script { font-size: 28px; line-height: 1.2; }
+.tagline { font-weight: 800; font-size: 15px; }
+
+/* Phones */
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .brand { font-size: 28px; }
+  .site-nav { gap: 0 18px; font-size: 16px; }
+  .hero .wrap { flex-direction: column-reverse; align-items: stretch; text-align: center; }
+  .hero-text { align-items: stretch; }
+  .hero-lead { font-size: 18px; max-width: none; }
+  .hero-buttons { flex-direction: column; }
+  .btn { width: 100%; }
+  .hero-art img { max-width: 340px; }
+  .section { padding-top: 44px; padding-bottom: 56px; }
+  .cookies { grid-template-columns: 1fr 1fr; gap: 28px 16px; }
+  .cookie h3 { font-size: 18px; }
+  .cookie p { font-size: 15px; line-height: 1.4; }
+  .about-text { font-size: 17px; align-items: stretch; }
+  .photo-slot { max-width: none; flex-basis: 100%; }
+  .order .wrap { align-items: stretch; gap: 28px; padding-top: 40px; padding-bottom: 48px; }
+  .steps li { flex-direction: row; gap: 16px; }
+  .step-num { font-size: 44px; width: 28px; flex: none; }
+  .steps h3 { font-size: 20px; }
+  .sweets { text-align: center; justify-content: center; }
+  .sweets-art img { max-width: 260px; }
+  .sweets-text { align-items: stretch; }
+  .center-stack { align-items: stretch; }
+  .site-footer .wrap { flex-direction: column; text-align: center; gap: 6px; }
+  .footer-brand { align-items: center; margin-bottom: 6px; }
+  .warning { text-align: center; }
+}
